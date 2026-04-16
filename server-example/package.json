@@ -1,0 +1,10 @@
+{
+  "name": "wterm-ws-server",
+  "version": "1.0.0",
+  "description": "示例 WebSocket PTY 后端",
+  "main": "server.js",
+  "dependencies": {
+    "node-pty": "^1.0.0",
+    "ws": "^8.14.0"
+  }
+}
